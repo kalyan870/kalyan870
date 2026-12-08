@@ -17,6 +17,16 @@ I’m a Computer Science student at Vignan’s Institute of Information Technolo
 [![KalyanHub](https://img.shields.io/badge/KalyanHub-Learning%20%26%20Projects-f26b38?style=flat)](https://kalyanhub.netlify.app/)
 [![Portfolio showcase](https://img.shields.io/badge/Portfolio-Video%20%26%20Project%20Decks-142133?style=flat)](https://github.com/kalyan870/kalyan-profile-showcase)
 
+## At a glance
+
+| | |
+| --- | --- |
+| **Role** | AI & Full-Stack Developer |
+| **Education** | B.Tech in Computer Science, Vignan's Institute of Information Technology · 2028 |
+| **Focus** | Python, applied AI, RAG, agents, computer vision, APIs, React, and TypeScript |
+| **Looking for** | AI/ML and Software Engineering internships |
+| **How I work** | Build practical prototypes, verify what runs, and document setup and limitations |
+
 <p align="center">
   <a href="#about-me">About</a> ·
   <a href="#what-i-build">Focus Areas</a> ·
@@ -53,7 +63,7 @@ I’m a Computer Science student at Vignan’s Institute of Information Technolo
 
 [Watch the 5:58 portfolio, LinkedIn, and GitHub film](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_Full_LinkedIn_GitHub_Portfolio_Film_Final.mp4) · [Browse the presentation library](https://github.com/kalyan870/kalyan-profile-showcase)
 
-The release includes the combined presentation, a visual-enhanced LinkedIn profile overview, a 53-repository architecture and technology catalog, portfolio stack slides, and separate project presentation and explanation archives.
+The release includes the combined presentation, a visual LinkedIn profile overview, a project architecture and technology catalog made from an earlier repository snapshot, portfolio stack slides, and separate project presentation and explanation archives. The catalog is an archive, not a current repository count.
 
 ## Featured projects
 
