@@ -6,65 +6,82 @@
   </picture>
 </p>
 
-<p align="center"><strong>AI & Full-Stack Developer | B.Tech CSE '28 | Seeking AI/ML and Software Engineering Internships</strong></p>
+<h3 align="center">AI & Full-Stack Developer | B.Tech CSE '28</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> |
-  <a href="https://saragadamkalyan.substack.com">Writing</a> |
-  <a href="https://kalyannexus.vercel.app/">Portfolio</a> |
-  <a href="mailto:saragadamkalyan068@gmail.com">Email</a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&height=48&lines=Building+practical+AI+applications;Exploring+LLMs%2C+RAG%2C+and+AI+agents;Learning+by+building+and+sharing" alt="Building practical AI applications, exploring LLMs, RAG and agents">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/saragadamkalyan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:saragadamkalyan068@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://kalyannexus.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
 ---
 
 ## About
 
-I am a Computer Science student at Vignan's Institute of Information Technology, graduating in 2028. I build and document practical AI and full-stack projects, focusing on LLM applications, retrieval-augmented generation, agents, computer vision, and web development.
+I am a Computer Science student at Vignan's Institute of Information Technology, graduating in 2028. I build and document practical AI and full-stack projects, focusing on LLM applications, retrieval-augmented generation, AI agents, computer vision, and web development.
 
 I am seeking AI/ML and software engineering internships. I value clear documentation, working demos, and honest notes about project scope and limitations.
 
-## Technical skills
+## Skills
 
-| Area | Tools and topics |
-| --- | --- |
-| Languages | Python, JavaScript, TypeScript, SQL |
-| AI and machine learning | LLM applications, RAG, AI agents, machine learning, computer vision |
-| Backend and APIs | FastAPI, Django REST Framework, Node.js |
-| Frontend | React, Next.js, HTML, CSS |
-| Data and retrieval | PostgreSQL, Supabase, Qdrant |
-| Tools and delivery | Git, GitHub Actions, Docker, Vercel, Netlify, Ollama, OpenRouter |
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark&animate=true" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLM%20Applications-6C63FF?style=flat-square" alt="LLM applications">
+  <img src="https://img.shields.io/badge/RAG-7C4DFF?style=flat-square" alt="Retrieval augmented generation">
+  <img src="https://img.shields.io/badge/AI%20Agents-0084FF?style=flat-square" alt="AI agents">
+  <img src="https://img.shields.io/badge/Computer%20Vision-00A896?style=flat-square" alt="Computer vision">
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama" alt="Ollama">
+  <img src="https://img.shields.io/badge/OpenRouter-111111?style=flat-square" alt="OpenRouter">
+</p>
 
 ## Featured projects
 
-### [Live Forecast](https://github.com/kalyan870/live-forecast)
-A responsive weather dashboard built with HTML, CSS, and JavaScript. It presents current conditions, forecasts, UV and air-quality data, and a live radar view. See the repository for API setup and deployment details.
+<p align="center">
+  <a href="https://github.com/kalyan870/live-forecast"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=live-forecast&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Live Forecast repository card"></a>
+  <a href="https://github.com/kalyan870/rag-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=rag-system&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="RAG System repository card"></a>
+  <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=interviewiq-ai&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="InterviewIQ AI repository card"></a>
+  <a href="https://github.com/kalyan870/nexus-ai-customer-super-chatbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=nexus-ai-customer-super-chatbot&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="NEXUS AI repository card"></a>
+  <a href="https://github.com/kalyan870/aura-ai-receptionist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=aura-ai-receptionist&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="AURA AI Receptionist repository card"></a>
+  <a href="https://github.com/kalyan870/kalyan-ai-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=kalyan-ai-portfolio&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Kalyan AI Portfolio repository card"></a>
+</p>
 
-### [NEXUS AI - Customer Super Chatbot](https://github.com/kalyan870/nexus-ai-customer-super-chatbot)
-A customer-support application combining a conversational interface with account access, order tracking, and security guardrails. The README documents its architecture, configuration, and deployment requirements.
+[Browse all repositories](https://github.com/kalyan870?tab=repositories)
 
-### [AURA AI Receptionist](https://github.com/kalyan870/aura-ai-receptionist)
-A multimodal receptionist kiosk prototype with voice interaction, QR badges, role-based access, and a web interface. See the repository for the implemented workflows and service configuration.
+## GitHub activity
 
-### [InterviewIQ AI](https://github.com/kalyan870/interviewiq-ai)
-An interview-practice application with AI-assisted interview workflows, answer feedback, resume support, and analytics. The repository contains setup instructions and implementation details.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kalyan870&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1DA1F2" alt="GitHub statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyan870&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Most used languages">
+</p>
 
-### [RAG System](https://github.com/kalyan870/rag-system)
-A document question-answering project exploring hybrid retrieval, reranking, and evaluation. See its README for model configuration and the current retrieval pipeline.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kalyan870&bg_color=0D1117&color=58A6FF&line=1DA1F2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+</p>
 
-### [Kalyan AI Portfolio](https://github.com/kalyan870/kalyan-ai-portfolio)
-My portfolio source, presenting selected AI, LLM/RAG, agent, and full-stack work.
-
-## More work
-
-Browse [all repositories](https://github.com/kalyan870?tab=repositories) for additional experiments in local language models, computer vision, automation, data applications, and full-stack development. Each project README is the source of truth for its status, requirements, and available demo.
+<p align="center"><strong>Contribution trail</strong></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kalyan870/kalyan870/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kalyan870/kalyan870/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/kalyan870/kalyan870/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph">
+  </picture>
+</p>
 
 ## Connect
 
-- Email: [saragadamkalyan068@gmail.com](mailto:saragadamkalyan068@gmail.com)
-- LinkedIn: [linkedin.com/in/saragadamkalyan](https://www.linkedin.com/in/saragadamkalyan)
-- Portfolio: [kalyannexus.vercel.app](https://kalyannexus.vercel.app/)
-- Writing: [Saragadam Kalyan on Substack](https://saragadamkalyan.substack.com)
+<p align="center">
+  <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
+  <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> | 
+  <a href="https://kalyannexus.vercel.app/">Portfolio</a> | 
+  <a href="https://saragadamkalyan.substack.com">Substack</a>
+</p>
 
----
-
-<sub>Project descriptions reflect repository documentation; check each repository for current features and setup.</sub>
+<p align="center"><sub>Project details and implementation status are documented in each repository.</sub></p>
