@@ -30,7 +30,7 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 ## Skills
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark&animate=true" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kalyan870&bg_color=0D1117&color=58A6FF&line=1DA1F2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kalyan870&theme=github_dark" width="100%" alt="GitHub profile activity summary">
 </p>
 
 <p align="center"><strong>Contribution trail</strong></p>
