@@ -19,6 +19,8 @@
   <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
+<p align="center"><img src="https://www.gitskins.com/api/section/hero?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&pv=rngwWy2q11iCjuWy" width="100%" alt="Night City profile hero" /></p>
+
 ---
 
 ## About
@@ -77,6 +79,8 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
   <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Project Map card for Local SLM Ollama Lab" /></a>
 </p>
 
+<p align="center"><img src="https://www.gitskins.com/api/section/projects?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&pv=rngwWy2q11iCjuWy" width="100%" alt="Night City project landmarks" /></p>
+
 ## GitHub activity
 
 <p align="center">
@@ -91,9 +95,15 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyan870&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Most used languages">
 </p>
 
+<p align="center"><img src="https://www.gitskins.com/api/section/stats?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&pv=rngwWy2q11iCjuWy" width="100%" alt="Night City GitHub stats" /></p>
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kalyan870&theme=github_dark" width="100%" alt="GitHub profile activity summary">
 </p>
+
+<h3 align="center">The city never sleeps</h3>
+<p align="center"><img src="https://www.gitskins.com/api/section/night-city?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&pv=rngwWy2q11iCjuWy" width="100%" alt="Night City contribution skyline" /></p>
+<p align="center"><sub>Every tower is a day of contributions. Watch it build.</sub></p>
 
 <p align="center"><strong>Contribution trail</strong></p>
 <p align="center">
@@ -109,6 +119,8 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 <p align="center">
   <img src="https://www.gitskins.com/api/section/night-city?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&v=2026-11-11" width="100%" alt="Night City visual generated from my GitHub profile" />
 </p>
+
+<p align="center"><img src="https://www.gitskins.com/api/section/social?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&pv=rngwWy2q11iCjuWy" width="100%" alt="Night City social links visual" /></p>
 
 <p align="center">
   <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
