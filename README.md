@@ -72,19 +72,11 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 
 <p align="center"><a href="https://github.com/kalyan870?tab=repositories"><strong>Browse all repositories →</strong></a></p>
 
-### More project highlights
-<p align="center">
-  <a href="https://github.com/kalyan870/AdSpyAI"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=AdSpyAI&mode=dark&v=2026-11-11" width="48%" alt="AdSpyAI project card" /></a>
-  <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=interviewiq-ai&mode=dark&v=2026-11-11" width="48%" alt="InterviewIQ AI project card" /></a>
-  <a href="https://github.com/kalyan870/face-emotion"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=2&r=face-emotion&mode=dark&v=2026-11-11" width="48%" alt="Face Emotion project card" /></a>
-  <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Local SLM Ollama Lab project card" /></a>
-</p>
+### Live demos
 
-<p align="center"><sub>
-  <a href="https://ai-mock-interview-lime-beta.vercel.app/">InterviewIQ AI live demo</a> ·
-  <a href="https://face-emotion-frontend.vercel.app/">Face Emotion live demo</a> ·
-  <a href="https://local-slm-ollama-lab.vercel.app/">Local SLM Lab</a>
-</sub></p>
+- [InterviewIQ AI](https://ai-mock-interview-lime-beta.vercel.app/) — try the interview preparation platform.
+- [Face Emotion](https://face-emotion-frontend.vercel.app/) — open the emotion recognition dashboard.
+- [Local SLM Lab](https://local-slm-ollama-lab.vercel.app/) — visit the Ollama and local model lab.
 
 ## GitHub stats
 
