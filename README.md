@@ -30,6 +30,13 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 ## Skills
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=kalyan870&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-legend?username=kalyan870&mode=dark&v=2026-11-11" width="100%" alt="Languages used across my GitHub projects" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
 </p>
 
@@ -45,6 +52,13 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 ## Featured projects
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=kalyan870&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-graph?username=kalyan870&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Saragadam Kalyan's projects" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/kalyan870/live-forecast"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=live-forecast&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Live Forecast repository card"></a>
   <a href="https://github.com/kalyan870/rag-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=rag-system&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="RAG System repository card"></a>
   <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=interviewiq-ai&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="InterviewIQ AI repository card"></a>
@@ -56,6 +70,13 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 [Browse all repositories](https://github.com/kalyan870?tab=repositories)
 
 ## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=kalyan870&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/atlas-log?username=kalyan870&mode=dark&v=2026-11-11" width="100%" alt="GitHub contributions over the last 26 weeks" />
+  </picture>
+</p>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kalyan870&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1DA1F2" alt="GitHub statistics">
