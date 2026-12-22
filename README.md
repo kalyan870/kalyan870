@@ -107,7 +107,7 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 ## Connect
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/night-city?username=kalyan870&theme=aurora&v=2026-11-11" width="100%" alt="Night City visual generated from my GitHub profile" />
+  <img src="https://www.gitskins.com/api/section/night-city?username=kalyan870&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&v=2026-11-11" width="100%" alt="Night City visual generated from my GitHub profile" />
 </p>
 
 <p align="center">
