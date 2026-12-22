@@ -19,6 +19,13 @@
   <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/neon-city?username=kalyan870&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/neon-city?username=kalyan870&mode=dark&v=2026-11-11" width="100%" alt="Saragadam Kalyan's year as a neon skyline" />
+</picture>
+
+<sub>Every tower is a week of my contributions; the billboards are the languages I write most.</sub>
+
 ---
 
 ## About
