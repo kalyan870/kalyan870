@@ -82,9 +82,11 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 
 ### Live demos
 
-- [InterviewIQ AI](https://ai-mock-interview-lime-beta.vercel.app/) — try the interview preparation platform.
-- [Face Emotion](https://face-emotion-frontend.vercel.app/) — open the emotion recognition dashboard.
-- [Local SLM Lab](https://local-slm-ollama-lab.vercel.app/) — visit the Ollama and local model lab.
+<p align="center">
+  <a href="https://ai-mock-interview-lime-beta.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_INTERVIEWIQ_AI-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open InterviewIQ AI" /></a>
+  <a href="https://face-emotion-frontend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_FACE_EMOTION-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Face Emotion" /></a>
+  <a href="https://local-slm-ollama-lab.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_LOCAL_SLM_LAB-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Local SLM Lab" /></a>
+</p>
 
 ## GitHub stats
 
