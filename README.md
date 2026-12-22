@@ -81,7 +81,6 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 ## GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kalyan870&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1DA1F2" alt="GitHub statistics">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyan870&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Most used languages">
 </p>
 
