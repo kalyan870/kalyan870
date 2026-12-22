@@ -27,7 +27,7 @@ I’m a Computer Science student at Vignan’s Institute of Information Technolo
 
 I’m currently seeking AI/ML and software engineering internship opportunities. I care about clear documentation, usable demos, and communicating project scope accurately.
 
-## Tools & areas of focus
+## Tech stack & areas of focus
 
 <p align="center"><sub>Languages across my public repositories</sub></p>
 <p align="center">
@@ -52,7 +52,7 @@ I’m currently seeking AI/ML and software engineering internship opportunities.
 
 ## Featured projects
 
-A selection of repositories I’ve built across AI, data, and full-stack development.
+Selected work across AI, full-stack applications, and data-driven tools.
 
 <p align="center">
   <picture>
@@ -73,6 +73,9 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 <p align="center"><a href="https://github.com/kalyan870?tab=repositories"><strong>Browse all repositories →</strong></a></p>
 
 ### More project highlights
+
+A compact look at projects spanning retrieval, voice interfaces, computer vision, and local models.
+
 <p align="center">
   <a href="https://github.com/kalyan870/rag-system"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=rag-system&mode=dark&v=2026-11-11" width="48%" alt="Hybrid-Search RAG System project card" /></a>
   <a href="https://github.com/kalyan870/realtime-multimodal-app"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=realtime-multimodal-app&mode=dark&v=2026-11-11" width="48%" alt="Real-Time Multimodal Voice Assistant project card" /></a>
@@ -83,12 +86,14 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 ### Live demos
 
 <p align="center">
+  <a href="https://rag-chatbot-xi-beryl.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_HYBRID_RAG-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Hybrid-Search RAG" /></a>
+  <a href="https://saragadamkalyan-realtime-multimodal-frontend.hf.space/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_VOICE_ASSISTANT-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Real-Time Multimodal Voice Assistant" /></a>
   <a href="https://ai-mock-interview-lime-beta.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_INTERVIEWIQ_AI-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open InterviewIQ AI" /></a>
   <a href="https://face-emotion-frontend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_FACE_EMOTION-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Face Emotion" /></a>
   <a href="https://local-slm-ollama-lab.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_LOCAL_SLM_LAB-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Local SLM Lab" /></a>
 </p>
 
-## GitHub stats
+## GitHub activity & languages
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalyan870&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Most used languages">
@@ -99,6 +104,7 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 </p>
 
 ## Contribution trail
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kalyan870/kalyan870/output/github-contribution-grid-snake-dark.svg">
@@ -109,7 +115,7 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 
 ## Connect
 
-Find me across the web:
+Find me across the web.
 
 <p align="center">
   <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
