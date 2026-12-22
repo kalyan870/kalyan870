@@ -74,8 +74,8 @@ A selection of repositories I’ve built across AI, data, and full-stack develop
 
 ### More project highlights
 <p align="center">
-  <a href="https://github.com/kalyan870/AdSpyAI"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=AdSpyAI&mode=dark&v=2026-11-11" width="48%" alt="AdSpyAI project card" /></a>
-  <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=interviewiq-ai&mode=dark&v=2026-11-11" width="48%" alt="InterviewIQ AI project card" /></a>
+  <a href="https://github.com/kalyan870/rag-system"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=rag-system&mode=dark&v=2026-11-11" width="48%" alt="Hybrid-Search RAG System project card" /></a>
+  <a href="https://github.com/kalyan870/realtime-multimodal-app"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=realtime-multimodal-app&mode=dark&v=2026-11-11" width="48%" alt="Real-Time Multimodal Voice Assistant project card" /></a>
   <a href="https://github.com/kalyan870/face-emotion"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=2&r=face-emotion&mode=dark&v=2026-11-11" width="48%" alt="Face Emotion project card" /></a>
   <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Local SLM Ollama Lab project card" /></a>
 </p>
