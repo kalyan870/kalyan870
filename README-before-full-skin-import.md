@@ -1,3 +1,3 @@
-Backup of the profile README before the GitSkins section import, saved on 2026-12-22.
+# Original README backup
 
-The original content is preserved in the initial GitHub commit history for README.md. This marker file is not a content copy.
+The original profile README is preserved on the [backup-before-free-skin-import branch](https://github.com/kalyan870/kalyan870/blob/backup-before-free-skin-import/README.md). Use that branch to review or restore the version from before the GitSkins additions.
