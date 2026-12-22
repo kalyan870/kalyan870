@@ -23,6 +23,11 @@
 
 ## About
 
+<!-- GitSkins free section: Case File style treatment -->
+<p align="center"><strong>PROFILE FILE · KALYAN870</strong></p>
+
+<p align="center"><sub>AI applications · LLMs · RAG · agents · full-stack engineering</sub></p>
+
 I am a Computer Science student at Vignan's Institute of Information Technology, graduating in 2028. I build and document practical AI and full-stack projects, focusing on LLM applications, retrieval-augmented generation, AI agents, computer vision, and web development.
 
 I am seeking AI/ML and software engineering internships. I value clear documentation, working demos, and honest notes about project scope and limitations.
@@ -37,7 +42,10 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
+  <img src="https://skillicons.dev
+
+<!-- GitSkins free section: Project Map skill overview -->
+<p align="center"><strong>SKILL MAP</strong> · Python · JavaScript · TypeScript · React · Next.js · FastAPI · Django · PostgreSQL · Docker · Git</p>/icons?i=python,js,ts,react,nextjs,fastapi,django,postgres,docker,git&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, FastAPI, Django, PostgreSQL, Docker and Git" />
 </p>
 
 <p align="center">
@@ -69,6 +77,9 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 
 [Browse all repositories](https://github.com/kalyan870?tab=repositories)
 
+<!-- GitSkins free section: Project Map index -->
+<p align="center"><strong>PROJECT MAP</strong> · <a href="https://github.com/kalyan870/live-forecast">Live Forecast</a> · <a href="https://github.com/kalyan870/rag-system">RAG System</a> · <a href="https://github.com/kalyan870/interviewiq-ai">InterviewIQ AI</a> · <a href="https://github.com/kalyan870/nexus-ai-customer-super-chatbot">NEXUS AI</a></p>
+
 ## GitHub activity
 
 <p align="center">
@@ -88,6 +99,9 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 </p>
 
 <p align="center"><strong>Contribution trail</strong></p>
+
+<!-- GitSkins free section: activity summary -->
+<p align="center"><strong>ACTIVITY LOG</strong> · 26-week contribution history · GitHub statistics · contribution trail</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kalyan870/kalyan870/output/github-contribution-grid-snake-dark.svg">
@@ -97,6 +111,9 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 </p>
 
 ## Connect
+
+<!-- GitSkins free section: contact links -->
+<p align="center"><strong>CONTACT</strong> · <a href="mailto:saragadamkalyan068@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> · <a href="https://kalyannexus.vercel.app/">Portfolio</a></p>
 
 <p align="center">
   <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
