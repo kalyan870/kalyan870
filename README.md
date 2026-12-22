@@ -23,12 +23,13 @@
 
 ## About
 
-I am a Computer Science student at Vignan's Institute of Information Technology, graduating in 2028. I build and document practical AI and full-stack projects, focusing on LLM applications, retrieval-augmented generation, AI agents, computer vision, and web development.
+I’m a Computer Science student at Vignan’s Institute of Information Technology, graduating in 2028. I build practical AI and full-stack projects, with a focus on LLM applications, retrieval-augmented generation, AI agents, computer vision, and web development.
 
-I am seeking AI/ML and software engineering internships. I value clear documentation, working demos, and honest notes about project scope and limitations.
+I’m currently seeking AI/ML and software engineering internship opportunities. I care about clear documentation, usable demos, and communicating project scope accurately.
 
-## Tech stack & focus
+## Tools & areas of focus
 
+<p align="center"><sub>Languages across my public repositories</sub></p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=kalyan870&mode=light&v=2026-11-11" />
@@ -51,6 +52,8 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
 
 ## Featured projects
 
+A selection of repositories I’ve built across AI, data, and full-stack development.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=kalyan870&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240351379%3Fu%3De58bc8c1ce38de2adfaf39017e723cbe1497ca52%26v%3D4&mode=light&v=2026-11-11" />
@@ -67,15 +70,23 @@ I am seeking AI/ML and software engineering internships. I value clear documenta
   <a href="https://github.com/kalyan870/kalyan-ai-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=kalyan-ai-portfolio&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Kalyan AI Portfolio repository card"></a>
 </p>
 
-[Browse all repositories](https://github.com/kalyan870?tab=repositories)
+<p align="center"><a href="https://github.com/kalyan870?tab=repositories"><strong>Browse all repositories →</strong></a></p>
 
 ### More project highlights
 <p align="center">
-  <a href="https://github.com/kalyan870/AdSpyAI"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=AdSpyAI&mode=dark&v=2026-11-11" width="48%" alt="Project Map card for AdSpyAI" /></a>
-  <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=interviewiq-ai&mode=dark&v=2026-11-11" width="48%" alt="Project Map card for InterviewIQ AI" /></a>
-  <a href="https://github.com/kalyan870/face-emotion"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=2&r=face-emotion&mode=dark&v=2026-11-11" width="48%" alt="Project Map card for Face Emotion" /></a>
-  <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Project Map card for Local SLM Ollama Lab" /></a>
+  <a href="https://github.com/kalyan870/AdSpyAI"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=AdSpyAI&mode=dark&v=2026-11-11" width="48%" alt="AdSpyAI project card" /></a>
+  <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=interviewiq-ai&mode=dark&v=2026-11-11" width="48%" alt="InterviewIQ AI project card" /></a>
+  <a href="https://github.com/kalyan870/face-emotion"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=2&r=face-emotion&mode=dark&v=2026-11-11" width="48%" alt="Face Emotion project card" /></a>
+  <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Local SLM Ollama Lab project card" /></a>
 </p>
+
+<p align="center"><sub>
+  <a href="https://ai-mock-interview-lime-beta.vercel.app/">InterviewIQ AI live demo</a> ·
+  <a href="https://face-emotion-frontend.vercel.app/">Face Emotion live demo</a> ·
+  <a href="https://local-slm-ollama-lab.vercel.app/">Local SLM Lab</a>
+</sub></p>
+
+## GitHub stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kalyan870&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1DA1F2" alt="GitHub statistics">
@@ -106,4 +117,4 @@ Find me across the web:
   <a href="https://saragadamkalyan.substack.com">Substack</a>
 </p>
 
-<p align="center"><sub>Project details and implementation status are documented in each repository.</sub></p>
+<p align="center"><sub>For source code, setup instructions, and project notes, visit each repository.</sub></p>
