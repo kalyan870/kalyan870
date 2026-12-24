@@ -21,6 +21,12 @@
 
 ---
 
+## Live preview
+
+![Live screenshot of kalyan870](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyanhub.netlify.app)
+
 ## About
 
 I’m a Computer Science student at Vignan’s Institute of Information Technology, graduating in 2028. I build practical AI and full-stack projects, with a focus on LLM applications, retrieval-augmented generation, AI agents, computer vision, and web development.
