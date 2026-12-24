@@ -93,6 +93,14 @@ A compact look at projects spanning retrieval, voice interfaces, computer vision
   <a href="https://local-slm-ollama-lab.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_LOCAL_SLM_LAB-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Local SLM Lab" /></a>
 </p>
 
+### Selected live projects
+
+| Project | What it does | Links |
+|---|---|---|
+| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [Live demo](https://aura-ai-receptionist-black.vercel.app) · [Source](https://github.com/kalyan870/aura-ai-receptionist) |
+| **OfferCheck** | Student-focused internship and job-offer risk screening demo. | [Live demo](https://offercheck-six.vercel.app) · [Showcase](https://github.com/kalyan870/offercheck) |
+| **SchemeSaathi** | Eight-question public-scheme eligibility navigator. | [Live demo](https://schemesaathi-five.vercel.app) · [Showcase](https://github.com/kalyan870/schemesaathi) |
+| **FixMyWard** | Map-based civic issue browsing and reporting demo. | [Live demo](https://fixmyward-eight.vercel.app) · [Showcase](https://github.com/kalyan870/fixmyward) |
 ## GitHub activity & languages
 
 <p align="center">
