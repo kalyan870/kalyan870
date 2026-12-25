@@ -15,7 +15,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/saragadamkalyan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saragadamkalyan068@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://kalyannexus.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://skalyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://kalyanwebsite-870.vercel.app/"><img src="https://img.shields.io/badge/Website-Visit-0B6E4F?style=for-the-badge&logo=vercel&logoColor=white" alt="Kalyan website"></a>
   <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
@@ -25,7 +26,7 @@
 
 ![Live screenshot of kalyan870](docs/screenshots/live-preview.png)
 
-[Open the live app →](https://kalyanhub.netlify.app)
+[![Live demo: Open KalyanHub](https://img.shields.io/badge/LIVE_DEMO-OPEN_KALYANHUB-0B6E4F?style=for-the-badge&labelColor=555555)](https://kalyanhub.netlify.app)
 
 ## About
 
@@ -73,7 +74,7 @@ Selected work across AI, full-stack applications, and data-driven tools.
   <a href="https://github.com/kalyan870/interviewiq-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=interviewiq-ai&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="InterviewIQ AI repository card"></a>
   <a href="https://github.com/kalyan870/nexus-ai-customer-super-chatbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=nexus-ai-customer-super-chatbot&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="NEXUS AI repository card"></a>
   <a href="https://github.com/kalyan870/aura-ai-receptionist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=aura-ai-receptionist&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="AURA AI Receptionist repository card"></a>
-  <a href="https://github.com/kalyan870/kalyan-ai-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=kalyan-ai-portfolio&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Kalyan AI Portfolio repository card"></a>
+  <a href="https://github.com/kalyan870/skalyan-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalyan870&repo=skalyan-portfolio&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="SKalyan Portfolio repository card"></a>
 </p>
 
 <p align="center"><a href="https://github.com/kalyan870?tab=repositories"><strong>Browse all repositories →</strong></a></p>
@@ -103,10 +104,10 @@ A compact look at projects spanning retrieval, voice interfaces, computer vision
 
 | Project | What it does | Links |
 |---|---|---|
-| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [Live demo](https://aura-ai-receptionist-black.vercel.app) · [Source](https://github.com/kalyan870/aura-ai-receptionist) |
-| **OfferCheck** | Student-focused internship and job-offer risk screening demo. | [Live demo](https://offercheck-six.vercel.app) · [Showcase](https://github.com/kalyan870/offercheck) |
-| **SchemeSaathi** | Eight-question public-scheme eligibility navigator. | [Live demo](https://schemesaathi-five.vercel.app) · [Showcase](https://github.com/kalyan870/schemesaathi) |
-| **FixMyWard** | Map-based civic issue browsing and reporting demo. | [Live demo](https://fixmyward-eight.vercel.app) · [Showcase](https://github.com/kalyan870/fixmyward) |
+| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [![Live demo: Open AURA AI](https://img.shields.io/badge/LIVE_DEMO-OPEN_AURA_AI-0B6E4F?style=for-the-badge&labelColor=555555)](https://aura-ai-receptionist-black.vercel.app) · [Source](https://github.com/kalyan870/aura-ai-receptionist) |
+| **OfferCheck** | Student-focused internship and job-offer risk screening demo. | [![Live demo: Open OfferCheck](https://img.shields.io/badge/LIVE_DEMO-OPEN_OFFERCHECK-0B6E4F?style=for-the-badge&labelColor=555555)](https://offercheck-six.vercel.app) · [Showcase](https://github.com/kalyan870/offercheck) |
+| **SchemeSaathi** | Eight-question public-scheme eligibility navigator. | [![Live demo: Open SchemeSaathi](https://img.shields.io/badge/LIVE_DEMO-OPEN_SCHEMESAATHI-0B6E4F?style=for-the-badge&labelColor=555555)](https://schemesaathi-five.vercel.app) · [Showcase](https://github.com/kalyan870/schemesaathi) |
+| **FixMyWard** | Map-based civic issue browsing and reporting demo. | [![Live demo: Open FixMyWard](https://img.shields.io/badge/LIVE_DEMO-OPEN_FIXMYWARD-0B6E4F?style=for-the-badge&labelColor=555555)](https://fixmyward-eight.vercel.app) · [Showcase](https://github.com/kalyan870/fixmyward) |
 ## GitHub activity & languages
 
 <p align="center">
@@ -134,7 +135,8 @@ Find me across the web.
 <p align="center">
   <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
   <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> | 
-  <a href="https://kalyannexus.vercel.app/">Portfolio</a> | 
+  <a href="https://skalyan-portfolio.vercel.app/">Portfolio</a> |
+  <a href="https://kalyanwebsite-870.vercel.app/">Website</a> |
   <a href="https://saragadamkalyan.substack.com">Substack</a>
 </p>
 
