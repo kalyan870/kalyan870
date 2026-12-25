@@ -136,11 +136,11 @@ A compact look at projects spanning retrieval, voice interfaces, computer vision
 Find me across the web.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saragadamkalyan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn: Connect"></a>
-  <a href="mailto:saragadamkalyan068@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email: Contact"></a>
-  <a href="https://skalyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555" alt="Portfolio: Explore"></a>
-  <a href="https://kalyan870.github.io/kalyanwebsite/"><img src="https://img.shields.io/badge/Website-Visit-0B6E4F?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="Website: Visit"></a>
-  <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white&labelColor=555555" alt="Substack: Writing"></a>
+  <a href="mailto:saragadamkalyan068@gmail.com"><img src="https://img.shields.io/badge/-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/saragadamkalyan"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn"></a>
+  <a href="https://skalyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555" alt="Portfolio"></a>
+  <a href="https://kalyan870.github.io/kalyanwebsite/"><img src="https://img.shields.io/badge/-Website-0B6E4F?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="Website"></a>
+  <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/-Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white&labelColor=555555" alt="Substack"></a>
 </p>
 
 <p align="center"><sub>For source code, setup instructions, and project notes, visit each repository.</sub></p>
