@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> |
-  <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> |
-  <a href="https://skalyan-portfolio.vercel.app/">Portfolio</a> |
-  <a href="https://kalyan870.github.io/kalyanwebsite/">Website</a> |
-  <a href="https://saragadamkalyan.substack.com">Substack</a>
+  <a href="https://www.linkedin.com/in/saragadamkalyan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:saragadamkalyan068@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://skalyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://kalyan870.github.io/kalyanwebsite/"><img src="https://img.shields.io/badge/Website-Visit-0B6E4F?style=for-the-badge&logo=github&logoColor=white" alt="Kalyan website"></a>
+  <a href="https://saragadamkalyan.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
 ---
@@ -26,7 +26,7 @@
 
 ![SKalyan Portfolio homepage](https://raw.githubusercontent.com/kalyan870/skalyan-portfolio/main/screenshots/home-desktop.png)
 
-<a href="https://skalyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_SKALYAN_PORTFOLIO-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open SKalyan Portfolio" /></a>
+[![Live demo: Open SKalyan Portfolio](https://img.shields.io/badge/LIVE_DEMO-OPEN_SKALYAN_PORTFOLIO-0B6E4F?style=for-the-badge&labelColor=555555)](https://skalyan-portfolio.vercel.app/)
 
 ## About
 
