@@ -24,9 +24,9 @@
 
 ## Live preview
 
-![Live screenshot of kalyan870](docs/screenshots/live-preview.png)
+![SKalyan Portfolio homepage](https://raw.githubusercontent.com/kalyan870/skalyan-portfolio/main/screenshots/home-desktop.png)
 
-[![Live demo: Open KalyanHub](https://img.shields.io/badge/LIVE_DEMO-OPEN_KALYANHUB-0B6E4F?style=for-the-badge&labelColor=555555)](https://kalyanhub.netlify.app)
+[![Live demo: Open SKalyan Portfolio](https://img.shields.io/badge/LIVE_DEMO-OPEN_SKALYAN_PORTFOLIO-0B6E4F?style=for-the-badge&labelColor=555555)](https://skalyan-portfolio.vercel.app/)
 
 ## About
 
