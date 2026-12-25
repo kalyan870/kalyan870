@@ -136,8 +136,8 @@ A compact look at projects spanning retrieval, voice interfaces, computer vision
 Find me across the web.
 
 <p align="center">
-  <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> | 
-  <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> | 
+  <a href="mailto:saragadamkalyan068@gmail.com">Email me</a> |
+  <a href="https://www.linkedin.com/in/saragadamkalyan">LinkedIn</a> |
   <a href="https://skalyan-portfolio.vercel.app/">Portfolio</a> |
   <a href="https://kalyan870.github.io/kalyanwebsite/">Website</a> |
   <a href="https://saragadamkalyan.substack.com">Substack</a>
