@@ -81,13 +81,14 @@ Selected work across AI, full-stack applications, and data-driven tools.
 
 ### More project highlights
 
-A compact look at projects spanning retrieval, voice interfaces, computer vision, and local models.
+A compact look at projects spanning retrieval, voice interfaces, computer vision, local models, and civic issue reporting.
 
 <p align="center">
   <a href="https://github.com/kalyan870/rag-system"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=0&r=rag-system&mode=dark&v=2026-11-11" width="48%" alt="Hybrid-Search RAG System project card" /></a>
   <a href="https://github.com/kalyan870/realtime-multimodal-app"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=1&r=realtime-multimodal-app&mode=dark&v=2026-11-11" width="48%" alt="Real-Time Multimodal Voice Assistant project card" /></a>
   <a href="https://github.com/kalyan870/face-emotion"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=2&r=face-emotion&mode=dark&v=2026-11-11" width="48%" alt="Face Emotion project card" /></a>
   <a href="https://github.com/kalyan870/local-slm-ollama-lab"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=3&r=local-slm-ollama-lab&mode=dark&v=2026-11-11" width="48%" alt="Local SLM Ollama Lab project card" /></a>
+  <a href="https://github.com/kalyan870/fixmyward"><img src="https://www.gitskins.com/api/section/map-card?username=kalyan870&i=4&r=fixmyward&mode=dark&v=2026-11-11" width="48%" alt="FixMyWard civic issue reporting project card" /></a>
 </p>
 
 ### Live demos
@@ -98,16 +99,18 @@ A compact look at projects spanning retrieval, voice interfaces, computer vision
   <a href="https://ai-mock-interview-lime-beta.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_INTERVIEWIQ_AI-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open InterviewIQ AI" /></a>
   <a href="https://face-emotion-frontend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_FACE_EMOTION-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Face Emotion" /></a>
   <a href="https://local-slm-ollama-lab.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_LOCAL_SLM_LAB-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open Local SLM Lab" /></a>
+  <a href="https://fixmyward-eight.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_FIXMYWARD-0B6E4F?style=for-the-badge&labelColor=555555" alt="Live demo: Open FixMyWard" /></a>
 </p>
 
 ### Selected live projects
 
 | Project | What it does | Links |
 |---|---|---|
-| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [![Live demo: Open AURA AI](https://img.shields.io/badge/LIVE_DEMO-OPEN_AURA_AI-0B6E4F?style=for-the-badge&labelColor=555555)](https://aura-ai-receptionist-black.vercel.app) · [Source](https://github.com/kalyan870/aura-ai-receptionist) |
-| **OfferCheck** | Student-focused internship and job-offer risk screening demo. | [![Live demo: Open OfferCheck](https://img.shields.io/badge/LIVE_DEMO-OPEN_OFFERCHECK-0B6E4F?style=for-the-badge&labelColor=555555)](https://offercheck-six.vercel.app) · [Showcase](https://github.com/kalyan870/offercheck) |
-| **SchemeSaathi** | Eight-question public-scheme eligibility navigator. | [![Live demo: Open SchemeSaathi](https://img.shields.io/badge/LIVE_DEMO-OPEN_SCHEMESAATHI-0B6E4F?style=for-the-badge&labelColor=555555)](https://schemesaathi-five.vercel.app) · [Showcase](https://github.com/kalyan870/schemesaathi) |
-| **FixMyWard** | Map-based civic issue browsing and reporting demo. | [![Live demo: Open FixMyWard](https://img.shields.io/badge/LIVE_DEMO-OPEN_FIXMYWARD-0B6E4F?style=for-the-badge&labelColor=555555)](https://fixmyward-eight.vercel.app) · [Showcase](https://github.com/kalyan870/fixmyward) |
+| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [![Live demo: Open AURA AI](https://img.shields.io/badge/LIVE_DEMO-OPEN_AURA_AI-0B6E4F?style=for-the-badge&labelColor=555555)](https://aura-ai-receptionist-black.vercel.app/) · [Source](https://github.com/kalyan870/aura-ai-receptionist) |
+| **OfferCheck** | Student-focused internship and job-offer risk screening demo. | [![Live demo: Open OfferCheck](https://img.shields.io/badge/LIVE_DEMO-OPEN_OFFERCHECK-0B6E4F?style=for-the-badge&labelColor=555555)](https://offercheck-six.vercel.app/) · [Showcase](https://github.com/kalyan870/offercheck) |
+| **SchemeSaathi** | Eight-question public-scheme eligibility navigator. | [![Live demo: Open SchemeSaathi](https://img.shields.io/badge/LIVE_DEMO-OPEN_SCHEMESAATHI-0B6E4F?style=for-the-badge&labelColor=555555)](https://schemesaathi-five.vercel.app/) · [Showcase](https://github.com/kalyan870/schemesaathi) |
+| **FixMyWard** | Map-based civic issue browsing and reporting demo. | [![Live demo: Open FixMyWard](https://img.shields.io/badge/LIVE_DEMO-OPEN_FIXMYWARD-0B6E4F?style=for-the-badge&labelColor=555555)](https://fixmyward-eight.vercel.app/) · [Showcase](https://github.com/kalyan870/fixmyward) |
+
 ## GitHub activity & languages
 
 <p align="center">
