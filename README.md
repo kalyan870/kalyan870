@@ -1,3 +1,10 @@
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyanhub.netlify.app)
+
+🌐 **Live App:** [https://kalyanhub.netlify.app](https://kalyanhub.netlify.app)
+
+<!-- live-demo:end -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.png">
