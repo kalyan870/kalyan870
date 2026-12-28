@@ -56,11 +56,11 @@ I’m currently seeking AI/ML and software engineering internship opportunities.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLM%20Applications-6C63FF?style=flat-square" alt="LLM applications">
-  <img src="https://img.shields.io/badge/RAG-7C4DFF?style=flat-square" alt="Retrieval augmented generation">
-  <img src="https://img.shields.io/badge/AI%20Agents-0084FF?style=flat-square" alt="AI agents">
-  <img src="https://img.shields.io/badge/Computer%20Vision-00A896?style=flat-square" alt="Computer vision">
-  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama" alt="Ollama">
+  <img src="https://img.shields.io/static/v1?label=&message=LLM+Applications&color=6C63FF&style=flat-square" alt="LLM applications">
+  <img src="https://img.shields.io/static/v1?label=&message=RAG&color=7C4DFF&style=flat-square" alt="Retrieval augmented generation">
+  <img src="https://img.shields.io/static/v1?label=&message=AI+Agents&color=0084FF&style=flat-square" alt="AI agents">
+  <img src="https://img.shields.io/static/v1?label=&message=Computer+Vision&color=00A896&style=flat-square" alt="Computer vision">
+  <img src="https://img.shields.io/static/v1?label=&message=Ollama&color=111111&style=flat-square&logo=ollama" alt="Ollama">
   <img src="https://img.shields.io/badge/OpenRouter-111111?style=flat-square" alt="OpenRouter">
 </p>
 
